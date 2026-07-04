@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/background"
+    tools:context=".absensi">
+
+
+    <LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="16dp">
+
+        <ImageView
+            android:layout_width="90dp"
+            android:layout_height="70dp"
+            android:src="@drawable/logo"
+            android:contentDescription="Logo Kampus"/>
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginStart="12dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Absensi Online"
+                android:textSize="22dp"
+                android:textStyle="bold"
+                android:textColor="@color/lilac"
+                android:fontFamily="sans-serif"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Universitas Aisyah Pringsewu"
+                android:textSize="16dp"
+                android:fontFamily="sans-serif-smallcaps"
+                android:textColor="@color/lilac"/>
+        </LinearLayout>
+    </LinearLayout>
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:cardCornerRadius="16dp"
+        app:cardElevation="6dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Pilih Dosen"
+                android:textStyle="bold"
+                android:textSize="16sp"
+                android:layout_marginBottom="6dp"
+                android:textColor="@color/lilac"/>
+
+            <Spinner
+                android:id="@+id/spinnerDosen"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginVertical="12dp"
+                android:background="@color/lilac" />
+
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Informasi Perkuliahan"
+                android:textStyle="bold"
+                android:textSize="16sp"
+                android:layout_marginBottom="8dp"
+                android:textColor="@color/lilac"/>
+
+            <TextView
+                android:id="@+id/tvMatkul"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Mata Kuliah : Mobile Programming"
+                android:textColor="@color/lilac"/>
+
+            <TextView
+                android:id="@+id/tvSks"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="SKS : 3"
+                android:layout_marginTop="4dp"
+                android:textColor="@color/lilac"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="8dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Pertemuan Ke-"
+                    android:textColor="@color/lilac"/>
+
+                <EditText
+                    android:id="@+id/etPertemuan"
+                    android:layout_width="60dp"
+                    android:layout_height="wrap_content"
+                    android:inputType="number"
+                    android:hint="1"
+                    android:layout_marginStart="8dp" />
+            </LinearLayout>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginVertical="12dp"
+                android:background="@color/lilac" />
+
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Status Kehadiran"
+                android:textStyle="bold"
+                android:textSize="16sp"
+                android:layout_marginBottom="6dp"
+                android:textColor="@color/lilac"/>
+
+            <RadioGroup
+                android:id="@+id/rgKehadiran"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <RadioButton
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Hadir"
+                    android:textColor="@color/lilac"/>
+
+                <RadioButton
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Izin"
+                    android:textColor="@color/lilac"/>
+
+                <RadioButton
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Sakit"
+                    android:textColor="@color/lilac"/>
+
+                <RadioButton
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Alpha"
+                    android:textColor="@color/lilac"/>
+            </RadioGroup>
+
+            <Button
+                android:id="@+id/SimpanAbsensi"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Simpan Absensi"
+                android:layout_marginTop="16dp"
+                android:backgroundTint="@color/lilac"
+                android:textColor="@android:color/white" />
+
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+        <TextView
+            android:id="@+id/tvHasilAbsensi"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text=""
+            android:textColor="@color/thistle"
+            android:textSize="14sp"
+            android:layout_marginTop="16dp"
+            android:padding="12dp"
+            android:background="@android:color/transparent"
+            android:visibility="gone" />
+
+
+    </LinearLayout>
+</ScrollView>

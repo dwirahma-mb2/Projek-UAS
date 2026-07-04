@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="lavender">#E4A0F7</color>
+    <color name="lilac">#B660CD</color>
+    <color name="thistle">#D8BFD8</color>
+    <color name="mauve">#784B84</color>
+
+    <color name="backgroundLight">#F7F7F7</color>
+    <color name="textPrimary">#212121</color>
+    <color name="textSecondary">#757575</color>
+    <color name="divider">#BDBDBD</color>
+    <color name="colorPrimary">#6200EE</color>
+    <color name="colorLogout">#D32F2F</color>
+
+</resources>
